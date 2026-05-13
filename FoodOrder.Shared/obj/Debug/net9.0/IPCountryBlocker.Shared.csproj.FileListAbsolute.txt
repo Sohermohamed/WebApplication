@@ -1,0 +1,12 @@
+C:\Users\Lenovo\source\repos\IPCountryBlocker\IPCountryBlocker.Shared\bin\Debug\net9.0\IPCountryBlocker.Shared.deps.json
+C:\Users\Lenovo\source\repos\IPCountryBlocker\IPCountryBlocker.Shared\bin\Debug\net9.0\IPCountryBlocker.Shared.dll
+C:\Users\Lenovo\source\repos\IPCountryBlocker\IPCountryBlocker.Shared\bin\Debug\net9.0\IPCountryBlocker.Shared.pdb
+C:\Users\Lenovo\source\repos\IPCountryBlocker\IPCountryBlocker.Shared\obj\Debug\net9.0\IPCountryBlocker.Shared.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lenovo\source\repos\IPCountryBlocker\IPCountryBlocker.Shared\obj\Debug\net9.0\IPCountryBlocker.Shared.AssemblyInfoInputs.cache
+C:\Users\Lenovo\source\repos\IPCountryBlocker\IPCountryBlocker.Shared\obj\Debug\net9.0\IPCountryBlocker.Shared.AssemblyInfo.cs
+C:\Users\Lenovo\source\repos\IPCountryBlocker\IPCountryBlocker.Shared\obj\Debug\net9.0\IPCountryBlocker.Shared.csproj.CoreCompileInputs.cache
+C:\Users\Lenovo\source\repos\IPCountryBlocker\IPCountryBlocker.Shared\obj\Debug\net9.0\IPCountryBlocker.Shared.sourcelink.json
+C:\Users\Lenovo\source\repos\IPCountryBlocker\IPCountryBlocker.Shared\obj\Debug\net9.0\IPCountryBlocker.Shared.dll
+C:\Users\Lenovo\source\repos\IPCountryBlocker\IPCountryBlocker.Shared\obj\Debug\net9.0\refint\IPCountryBlocker.Shared.dll
+C:\Users\Lenovo\source\repos\IPCountryBlocker\IPCountryBlocker.Shared\obj\Debug\net9.0\IPCountryBlocker.Shared.pdb
+C:\Users\Lenovo\source\repos\IPCountryBlocker\IPCountryBlocker.Shared\obj\Debug\net9.0\ref\IPCountryBlocker.Shared.dll

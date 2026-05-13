@@ -1,0 +1,143 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Lenovo\\FoodOrder\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{10940909-3820-4463-84E6-7ADC621BA1D2}|FoodOrder.Web\\FoodOrder.Web.csproj|c:\\users\\lenovo\\foodorder\\foodorder.web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{10940909-3820-4463-84E6-7ADC621BA1D2}|FoodOrder.Web\\FoodOrder.Web.csproj|solutionrelative:foodorder.web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40CBD548-8B39-4B87-91C0-02AC768F84B1}|Core\\FoodOrder.Service\\FoodOrder.Service.csproj|c:\\users\\lenovo\\foodorder\\core\\foodorder.service\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40CBD548-8B39-4B87-91C0-02AC768F84B1}|Core\\FoodOrder.Service\\FoodOrder.Service.csproj|solutionrelative:core\\foodorder.service\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9BF1EF0-E5C4-42C5-B118-ADE05613CE1D}|Infrastructure\\FoodOrder.Presentation\\FoodOrder.Presentation.csproj|c:\\users\\lenovo\\foodorder\\infrastructure\\foodorder.presentation\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9BF1EF0-E5C4-42C5-B118-ADE05613CE1D}|Infrastructure\\FoodOrder.Presentation\\FoodOrder.Presentation.csproj|solutionrelative:infrastructure\\foodorder.presentation\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10940909-3820-4463-84E6-7ADC621BA1D2}|FoodOrder.Web\\FoodOrder.Web.csproj|c:\\users\\lenovo\\foodorder\\foodorder.web\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{10940909-3820-4463-84E6-7ADC621BA1D2}|FoodOrder.Web\\FoodOrder.Web.csproj|solutionrelative:foodorder.web\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{326EB9F7-CD77-461B-B1F0-52E2C8B96CAC}|Infrastructure\\FoodOrder.Persistence\\FoodOrder.Persistence.csproj|c:\\users\\lenovo\\foodorder\\infrastructure\\foodorder.persistence\\migrations\\20260511233822_initil.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{326EB9F7-CD77-461B-B1F0-52E2C8B96CAC}|Infrastructure\\FoodOrder.Persistence\\FoodOrder.Persistence.csproj|solutionrelative:infrastructure\\foodorder.persistence\\migrations\\20260511233822_initil.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{326EB9F7-CD77-461B-B1F0-52E2C8B96CAC}|Infrastructure\\FoodOrder.Persistence\\FoodOrder.Persistence.csproj|c:\\users\\lenovo\\foodorder\\infrastructure\\foodorder.persistence\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{326EB9F7-CD77-461B-B1F0-52E2C8B96CAC}|Infrastructure\\FoodOrder.Persistence\\FoodOrder.Persistence.csproj|solutionrelative:infrastructure\\foodorder.persistence\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 1094,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\FoodOrder\\Core\\FoodOrder.Service\\Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "Core\\FoodOrder.Service\\Services\\AuthService.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\FoodOrder\\Core\\FoodOrder.Service\\Services\\AuthService.cs",
+              "RelativeToolTip": "Core\\FoodOrder.Service\\Services\\AuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T13:25:17.625Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\FoodOrder\\Infrastructure\\FoodOrder.Presentation\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\FoodOrder.Presentation\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\FoodOrder\\Infrastructure\\FoodOrder.Presentation\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "Infrastructure\\FoodOrder.Presentation\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAADIAAAAAAAAAAAAAAAsAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T13:24:50.828Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\FoodOrder\\FoodOrder.Web\\appsettings.json",
+              "RelativeDocumentMoniker": "FoodOrder.Web\\appsettings.json",
+              "ToolTip": "C:\\Users\\Lenovo\\FoodOrder\\FoodOrder.Web\\appsettings.json",
+              "RelativeToolTip": "FoodOrder.Web\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-13T10:08:09.026Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "20260511233822_initil.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\FoodOrder\\Infrastructure\\FoodOrder.Persistence\\Migrations\\20260511233822_initil.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\FoodOrder.Persistence\\Migrations\\20260511233822_initil.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\FoodOrder\\Infrastructure\\FoodOrder.Persistence\\Migrations\\20260511233822_initil.cs",
+              "RelativeToolTip": "Infrastructure\\FoodOrder.Persistence\\Migrations\\20260511233822_initil.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T23:38:23.163Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\FoodOrder\\FoodOrder.Web\\Program.cs",
+              "RelativeDocumentMoniker": "FoodOrder.Web\\Program.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\FoodOrder\\FoodOrder.Web\\Program.cs",
+              "RelativeToolTip": "FoodOrder.Web\\Program.cs",
+              "ViewState": "AgIAAJYAAAAAAAAAAAAAAJ4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T23:36:13.605Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\FoodOrder\\Infrastructure\\FoodOrder.Persistence\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\FoodOrder.Persistence\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\FoodOrder\\Infrastructure\\FoodOrder.Persistence\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "Infrastructure\\FoodOrder.Persistence\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T23:06:22.968Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 276,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
